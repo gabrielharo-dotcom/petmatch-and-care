@@ -1,0 +1,14 @@
+.flow-stack,.flow-fields {display:grid;gap:16px}
+.flow-fields label {display:grid;gap:6px}
+.flow-fields .check {display:flex;align-items:center}
+.flow-box {background:#fff;border:1px solid #dce4da;border-radius:14px;padding:15px 18px;margin:12px 0}
+.flow-box summary {cursor:pointer;font-weight:650;color:#344b3e}
+.flow-note {padding:14px 16px;background:#fff6e8;border:1px solid #ebd6bb;border-radius:12px}
+.flow-row {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:11px 0;border-bottom:1px solid #e8ece6}
+.flow-row small {display:block;margin-top:3px}
+.flow-stack h2 {margin-bottom:16px}.flow-fields>.primary {justify-self:start}
+.schedule-fields,.schedule-stats{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(190px,100%),1fr));align-items:end;padding:14px 0}
+.schedule-section>p,.schedule-section small{color:#536658}
+.schedule-line,.schedule-inline{display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.schedule-line {padding:12px 0;border-top:1px solid #e0e6df}
+.schedule-line small{display:block;font-size:12px}

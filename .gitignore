@@ -1,0 +1,25 @@
+node_modules/
+dist/
+.env*
+!.env.example
+.vercel/
+
+# Entornos, firmas y archivos generados
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+key.properties
+local.properties
+*.log
+*.sql.gz
+*.dump
+*.sqlite*
+*.bak
+
+# Capturas, diagnósticos y archivos de montaje de desarrollo
+/grabacion/
+/reports/
+/vista-carrusel.png
+/vista-portada.png

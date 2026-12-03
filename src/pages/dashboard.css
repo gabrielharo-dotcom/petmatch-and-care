@@ -1,0 +1,37 @@
+.clinic-overview { --ink:#222d31; --muted:#586970; color:var(--ink); display:grid; gap:18px; font-family:"DM Sans",sans-serif }
+.db-stats { display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px }
+.clinic-overview .db-stat,.clinic-overview .db-card { border:1px solid #e0e5e5;border-radius:18px;background:#fff;box-shadow:0 3px 12px #20333c06;margin:0 }
+.clinic-overview .db-stat { display:grid;text-align:left;justify-content:stretch;gap:3px;padding:17px 20px;color:var(--muted);font-size:13px;transition:transform .15s,border-color .15s }
+.clinic-overview .db-stat:hover { transform:translateY(-2px);border-color:var(--tone) }
+.db-stat.orange { --tone:#ad4a1e;--tint:#ffebdb }.db-stat.violet { --tone:#7551a6;--tint:#eee7fa }.db-stat.green { --tone:#32705b;--tint:#dff1e8 }.db-stat.blue { --tone:#376889;--tint:#e1eef8 }
+.db-stat-head { display:flex;align-items:center;justify-content:space-between;color:#77878c }
+.db-stat-head i { display:grid;place-items:center;border-radius:12px;width:36px;height:36px;background:var(--tint);color:var(--tone) }
+.db-stat strong { font:650 clamp(28px,3vw,42px)/1.15 Manrope,sans-serif;letter-spacing:-2px;color:var(--ink);margin-top:7px }
+.db-grid { display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:18px;align-items:start }
+.db-workday { display:grid; gap:18px; min-width:0; container-type:inline-size }
+.db-lists { display:grid; gap:18px; min-width:0 }
+@container (min-width:650px) {
+  .db-lists { grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) }
+}
+.clinic-overview .db-card { padding:20px;min-width:0 }
+.db-card header { display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:15px }
+.clinic-overview h2 { font:700 18px/1.25 Manrope,sans-serif;color:var(--ink);letter-spacing:-.5px;margin:0 }
+.db-card header button,.db-card select,.db-benito button { display:inline-flex;align-items:center;gap:6px;font-size:12px;padding:7px 12px;border:1px solid #dce2e1;background:white;border-radius:24px;color:#374448 }
+.db-series { display:flex;gap:3%;height:160px;align-items:stretch }
+.db-column { flex:1;min-width:0;display:flex;flex-direction:column;text-align:center }
+.db-track { flex:1;display:flex;align-items:flex-end;justify-content:center;background:repeating-linear-gradient(to top,#e8eded 0 1px,transparent 1px 33.33%) }
+.db-track i { width:min(50%,36px);background:linear-gradient(#da773e,#ffc99e);border-radius:7px 7px 0 0;position:relative }
+.db-track b { position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font:600 12px Manrope;color:#6c4735;padding-bottom:3px }
+.db-column>span { font-size:11px;color:var(--muted);margin-top:7px }
+.db-benito { align-self:stretch;min-height:218px;position:relative;isolation:isolate;overflow:hidden;border-radius:18px;background:#34261f;display:flex;align-items:end }
+.db-benito img,.db-benito:after { position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:65% 36%;z-index:-2 }
+.db-benito:after { content:"";background:linear-gradient(90deg,#201610ed,rgba(32,22,16,.56) 49%,transparent);z-index:-1 }
+.db-benito>div { padding:22px }.db-benito small { color:#ffe1cc;font-size:11px }.clinic-overview .db-benito h2 { color:white;font-size:26px;margin:8px 0 16px }
+.db-appointment { display:grid;grid-template-columns:auto 1fr auto auto;align-items:center;gap:12px;padding:10px 0;border-top:1px solid #edf0ef }
+.db-appointment .avatar { width:38px;height:38px;border-radius:12px;object-fit:cover }.db-appointment b { font-size:13px }.clinic-overview .db-appointment small,.clinic-overview .db-event small { display:block;color:var(--muted);font-size:11px;margin-top:3px }
+.db-event { display:flex;gap:12px;font-size:13px;line-height:1.5;padding:12px 0;border-top:1px solid #edf0ef }.db-event i { width:8px;height:8px;border-radius:50%;background:#c97b46;margin-top:5px;flex:none }
+@media(max-width:1050px){.db-grid{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}.db-appointment{gap:7px}.db-stat-head i{width:30px;height:30px}}
+@media(max-width:820px){.db-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.db-grid{grid-template-columns:1fr}.db-benito{min-height:185px}.clinic-overview .db-stat{padding:14px}.db-card header h2{font-size:17px}}
+@media(max-width:440px){.clinic-overview .db-card{padding:14px}.db-appointment{grid-template-columns:auto 1fr auto}.db-appointment>.badge{grid-column:2/-1;justify-self:start}.db-column>span{font-size:10px}}
+@media(prefers-reduced-motion:reduce){.clinic-overview .db-stat{transition:none}}
+.db-card header { height:auto; padding:0; background:transparent; border:0; backdrop-filter:none; position:static }

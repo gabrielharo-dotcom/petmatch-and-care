@@ -1,0 +1,45 @@
+.pm-assistant{position:fixed;z-index:35;left:max(12px,env(safe-area-inset-left));bottom:max(10px,env(safe-area-inset-bottom));font-family:"DM Sans",sans-serif;color:#272e29}
+.app .sidebar-bottom{padding-bottom:121px}
+.pm-assistant .pm-launch{width:115px;height:113px;display:grid;place-items:center;padding:0;gap:0;position:relative;border:0;background:transparent;box-shadow:none;color:#543729}
+.pm-dog{width:108px;display:block}
+.pm-dog svg{display:block;overflow:visible}
+.pm-dog-tail{transform-origin:98px 78px;animation:pm-wag .58s ease-in-out infinite alternate}
+.pm-launch-label{position:absolute;bottom:0;padding:3px 11px;border-radius:30px;background:#fff8ed;border:1px solid #e9d5c3;font-size:11px;font-weight:700}
+.pm-dog-sleep-eyes,.pm-zzz{display:none}
+.pm-launch.sleep .pm-dog{transform:translateY(13px) scaleY(.74);animation:pm-breathe 1.8s ease-in-out infinite alternate}
+.pm-launch.sleep .pm-dog-eyes{display:none}
+.pm-launch.sleep .pm-dog-sleep-eyes,.pm-launch.sleep .pm-zzz{display:block}
+.pm-launch.sleep .pm-dog-tail{animation:none}
+.pm-zzz{position:absolute;top:7px;right:15px;font-weight:800;color:#885333;animation:pm-dream 1.8s ease-out infinite}
+.pm-launch.circle .pm-dog{animation:pm-circle 1.9s ease-in-out}
+.pm-launch.leaving{animation:pm-run-out .42s ease-in forwards}
+.pm-launch.returning{animation:pm-run-in .42s ease-out}
+.pm-launch:is(.leaving,.returning,.circle) .pm-dog-leg{transform-origin:center;transform-box:fill-box;animation:pm-step .15s linear infinite alternate}
+.pm-launch:is(.leaving,.returning,.circle) .pm-dog-leg.rear{animation-direction:alternate-reverse}
+.pm-assistant .pm-chat{width:min(370px,calc(100vw - 28px));max-height:calc(100dvh - 24px);overflow:auto;display:flex;flex-direction:column;padding:0;margin:0;background:#fffcf7;border:1px solid #e2ccba;border-radius:22px;box-shadow:0 16px 54px #271b2340;transform-origin:bottom left;animation:pm-chat-in .25s ease-out}
+.pm-assistant .pm-chat.closing{animation:pm-chat-in .23s ease-in reverse forwards}
+.pm-chat-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px;background:#234639;color:#fff}
+.pm-chat-heading strong,.pm-chat-heading small{display:block;color:inherit}
+.pm-chat-heading small{margin-top:3px;font-size:12px}
+.pm-chat-heading button,.pm-chat-input button{padding:7px;border-radius:10px}
+.pm-chat-log{height:min(300px,42dvh);min-height:100px;overflow:auto;display:flex;flex-direction:column;gap:9px;padding:12px;font-size:14px}
+.pm-chat .pm-bubble{margin:0;align-self:flex-start;padding:9px 12px;border-radius:13px;background:#eaf0e7;color:#27392f;white-space:pre-wrap;overflow-wrap:anywhere}
+.pm-chat .pm-bubble.user{align-self:flex-end;background:#fce5d2;color:#622d10}
+.pm-bubble small{display:block;margin-top:4px;font-size:11px;color:#4f6659}
+.pm-chat form{display:grid;gap:5px;padding:12px;border-top:1px solid #eee1d6}
+.pm-chat-label,.pm-chat form small{font-size:12px;color:#493a31}
+.pm-chat-input{display:flex;gap:8px}
+.pm-chat-input input{min-width:0;flex:1;font-size:16px}
+.pm-chat-input button{background:#a94318;color:#fff}
+.pm-chat-input button:disabled{opacity:.55}
+.pm-chat-error{padding:0 12px;color:#8d291d;font-size:13px}
+@keyframes pm-wag{to{transform:rotate(13deg)}}
+@keyframes pm-breathe{to{transform:translateY(12px) scaleY(.77)}}
+@keyframes pm-dream{to{transform:translate(9px,-12px);opacity:0}}
+@keyframes pm-circle{25%{transform:translate(23px,-9px) scaleX(-1)}50%{transform:translate(19px,4px) scaleX(-1)}75%{transform:translate(-8px,4px)}}
+@keyframes pm-step{from{transform:rotate(-24deg)}to{transform:rotate(24deg)}}
+@keyframes pm-run-out{30%{transform:translate(12px,-6px)}100%{transform:translateX(-150px);opacity:0}}
+@keyframes pm-run-in{from{transform:translateX(-145px) scaleX(-1)}75%{transform:translate(7px,-5px) scaleX(-1)}}
+@keyframes pm-chat-in{from{transform:translate(-9px,15px) scale(.86);opacity:0}to{transform:none;opacity:1}}
+@media(max-width:620px){.pm-assistant .pm-launch{width:80px;height:84px}.pm-dog{width:78px}}
+@media(prefers-reduced-motion:reduce){.pm-assistant *{animation:none!important;transition:none!important}}
