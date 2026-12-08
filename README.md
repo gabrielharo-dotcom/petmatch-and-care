@@ -69,7 +69,7 @@ Abre la URL que imprime Vite y usa **Abrir demo** en la pantalla de acceso. Este
 ### Web conectada a PostgreSQL
 
 1. Crea una base PostgreSQL dedicada y un usuario con permisos para inicializar su esquema.
-2. Copia los valores pertinentes de [`.env.example`](.env.example) a `.env.backend.local`. Configura `DATABASE_URL`. Usa `ENABLE_DEMO=true` solamente si necesitas el acceso de demostración en desarrollo.
+2. Crea un archivo local `.env.backend.local` y configura `DATABASE_URL` con la conexión a tu base. Consulta la tabla de configuración operativa para las variables opcionales. Usa `ENABLE_DEMO=true` solamente si necesitas el acceso de demostración en desarrollo.
 3. Inicia el backend con `pnpm backend`. En otra terminal, ejecuta `pnpm dev:backend`.
 4. Abre la URL de Vite. El proxy del proyecto apunta a `127.0.0.1:3001`. Comprueba el servidor en `/api/health`.
 
@@ -100,7 +100,7 @@ Genera la invitación de propietario desde la ficha del paciente. Actívala en l
 | `PAYMENTS_MODE`, `MP_CLINIC_ID`, `MP_ACCESS_TOKEN`, `MP_WEBHOOK_SECRET` | Configuración de cobros para un comercio. Para configurar varios, usar `MP_MERCHANTS_JSON` en el servidor. |
 | `PETMATCH_API_URL` | Dirección pública de la API suministrada al compilar o ejecutar Flutter. |
 
-Las credenciales se inyectan en el servidor. El repositorio publica solo la plantilla de entorno. Usa datos ficticios en pruebas y demos. La base de datos y el almacenamiento del navegador requieren sus propios respaldos si se deben conservar registros.
+Las credenciales se inyectan en el servidor. Los archivos de entorno se mantienen fuera del control de versiones. Usa datos ficticios en pruebas y demos. La base de datos y el almacenamiento del navegador requieren sus propios respaldos si se deben conservar registros.
 
 ### API y comprobaciones
 

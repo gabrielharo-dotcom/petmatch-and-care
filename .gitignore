@@ -1,7 +1,8 @@
 node_modules/
 dist/
 .env*
-!.env.example
+*.env
+*.env.*
 .vercel/
 
 # Entornos, firmas y archivos generados
